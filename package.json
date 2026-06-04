@@ -1,0 +1,16 @@
+{
+  "name": "transactional-outbox-aflevering",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "tsx src/demo/run-demo.ts",
+    "demo:retry": "tsx src/demo/run-retry-demo.ts",
+    "check-types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}
